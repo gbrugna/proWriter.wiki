@@ -14,6 +14,6 @@ The code base is developed in a **git feature branch workflow** fashion.
 ### Definition of done
 In order to be considered done, the code must:
 - be commented (following the principle of commenting only when the code can't explain itself);
-- be documented
-- have been reviewed by another member of the team
-- have been committed to this repository
+- be documented;
+- have been reviewed by another member of the team;
+- have been committed to this repository;
