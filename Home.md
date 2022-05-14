@@ -9,6 +9,7 @@ Project: **proWriter**
 The project is being developed following the Scrum framework.
 ### Product backlog spreadsheet
 The link to our [product backlog spreadsheet on Google Drive](https://docs.google.com/spreadsheets/d/1CddF5SZSJtrc1MtB5AJpMzuPmfavttOnDiLQbLbHHo4/edit#gid=0).
+
 You can find our sprint backlog in the [specific page of the wiki](https://github.com/gbrugna/proWriter/wiki/Sprint-%231).
 ### Git Workflow
 The code base is developed in a **git feature branch workflow** fashion.
