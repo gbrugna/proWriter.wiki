@@ -1,0 +1,1 @@
+This page will contain some notes about the first sprint of development
