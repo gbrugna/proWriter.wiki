@@ -17,5 +17,6 @@ The code base is developed in a **git feature branch workflow** fashion.
 In order to be considered done, the code must:
 - be commented (following the principle of commenting only when the code can't explain itself);
 - be documented;
+- non devono essere presenti messaggi di errore o di debug nella console, sia lato client che lato server
 - have been reviewed by another member of the team;
 - have been committed to this repository;
