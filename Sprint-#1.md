@@ -5,7 +5,7 @@ At the end of the first sprint we should reach the point in which the platform c
 You can find the [sprint backlog on Google drive](https://docs.google.com/spreadsheets/d/1CddF5SZSJtrc1MtB5AJpMzuPmfavttOnDiLQbLbHHo4/edit#gid=2140256948)
 
 ## Test cases
-TBD
+You can find the [Test cases on Google Drive](https://docs.google.com/spreadsheets/d/1e9VwiSPI54Ze8c0adxejn3I_-VRwCR3D6KLY_dF0L-k/edit?usp=sharing)
 
 ## Sprint review
 TBD
