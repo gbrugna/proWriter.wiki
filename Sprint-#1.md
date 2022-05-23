@@ -8,7 +8,7 @@ You can find the [sprint backlog on Google drive](https://docs.google.com/spread
 You can find the [Test cases on Google Drive](https://docs.google.com/spreadsheets/d/1e9VwiSPI54Ze8c0adxejn3I_-VRwCR3D6KLY_dF0L-k/edit?usp=sharing)
 
 ## Sprint review
-TBD
+Much to our pleasure we managed to have a basic working system by the end of the first sprint, which means that the product owner will actually be able to start practicing already if they were to use our demo.
 
 ## Product backlog refinement
 Relevant points emerged from team disussions: After a fortnight collaboration it became clear that the project functionalities are feasible in the given time constraints. Thus the general suggestion would be to neither remove user stories nor to add new ones, though it could be the case that not all user stories will be carried out thouroughly and in line with the initial idea by the end of the second and last sprint.  
