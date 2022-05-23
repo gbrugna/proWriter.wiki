@@ -29,7 +29,7 @@ You can find our sprint backlog in the [specific page of the wiki](https://githu
 The code base is developed in a **git feature branch workflow** fashion.
 ### Definition of done
 In order to be considered done, the code must:
-- be commented (following the principle of commenting only when the code can't explain itself);
+- be commented;
 - be documented;
 - not print error or debug messages in the console, both client and server side; 
 - have been reviewed by another member of the team;
