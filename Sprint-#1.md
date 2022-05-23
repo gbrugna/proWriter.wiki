@@ -14,5 +14,8 @@ TBD
 Relevant points emerged from team disussions: After a fortnight collaboration it became clear that the project functionalities are feasible in the given time constraints. Thus the general suggestion would be to neither remove user stories nor to add new ones, though it could be the case that not all user stories will be carried out thouroughly and in line with the initial idea by the end of the second and last sprint.  
 
 ## Sprint retrospective
-Comment at the end of the sprint: All in all it is safe to say that the work that was carried out during the first sprint is solid. As we had all anticipated not everything was completed, but in a way that was part of the plan.
-What was good: There was great the spirit of collaboration and the willing to help from each member of the team 
+Comment at the end of the sprint: All in all it is safe to say that the work that was carried out during the first sprint is solid. As we had all anticipated not everything was completed, but that is absolutely ok.
+
+What was good: There was great spirit of collaboration and  willing to help from each member of the team. We all reckon that we are slightly better developers that we were two weeks ago and are all looking forwards to the second sprint.
+
+What was not so good: The meetings always end up lasting much longer than anticipated, which implies a great deal of collaboration but also ends up investing too much time that, perhaps, could have been spent in more efficient manners.
