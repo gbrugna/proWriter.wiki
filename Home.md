@@ -12,7 +12,7 @@ The main objective is to create a web application that allows its users to pract
 The project is being developed following the Scrum framework.
 
 ### Repository management
-TODO
+Following common practice the _src_ folder contains all the code, which contains the nodejs project which delivers static files from the _public_ folder.
 
 ### Branching scheme
 For the time being four branches have been created.
