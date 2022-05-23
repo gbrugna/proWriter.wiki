@@ -1,5 +1,8 @@
 Project: [**proWriter**](https://github.com/gbrugna/proWriter/)
 
+## Project idea
+The main objective is to create a web application that allows its users to practice their typing skills by writing down random bits of texts.
+
 ## Team members:
 * [Redi Vreto](https://github.com/EdmondDantes21)
 * [Saverio Morelli](https://github.com/Sav22999)
