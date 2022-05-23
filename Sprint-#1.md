@@ -11,7 +11,8 @@ You can find the [Test cases on Google Drive](https://docs.google.com/spreadshee
 TBD
 
 ## Product backlog refinement
-Relevant points emerged from team disussions: After a fortnight collaboration it became clear that the project functionalities are feasible in the given time constraints. Therefore the general idea would be to neither remove user stories nor to add new ones, though it could be the case that not all user stories will be carried out thouroughly by the end of the second and last sprint.  
+Relevant points emerged from team disussions: After a fortnight collaboration it became clear that the project functionalities are feasible in the given time constraints. Thus the general suggestion would be to neither remove user stories nor to add new ones, though it could be the case that not all user stories will be carried out thouroughly and in line with the initial idea by the end of the second and last sprint.  
 
 ## Sprint retrospective
-TBD
+Comment at the end of the sprint: All in all it is safe to say that the work that was carried out during the first sprint is solid. As we had all anticipated not everything was completed, but in a way that was part of the plan.
+What was good: There was great the spirit of collaboration and the willing to help from each member of the team 
