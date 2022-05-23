@@ -10,6 +10,17 @@ The main objective is to create a web application that allows its users to pract
 
 ## About the development
 The project is being developed following the Scrum framework.
+
+### Repository management
+TODO
+
+### Branching scheme
+For the time being four branches have been created.
+* **main**: the main one.
+* **backend**: to work with backend functionalities.
+* **scrittura-testo**: to handle the game functionalities.
+* **administrator-commands**: created to develop the administrator's services.
+
 ### Product backlog spreadsheet
 The link to our [product backlog spreadsheet on Google Drive](https://docs.google.com/spreadsheets/d/1CddF5SZSJtrc1MtB5AJpMzuPmfavttOnDiLQbLbHHo4/edit#gid=0).
 
