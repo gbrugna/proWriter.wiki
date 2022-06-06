@@ -27,7 +27,7 @@ The agile methodology turned out to be more useful than ever in this second spri
 For an hypothetical third sprint we would surely implement methods to allow admins to add other admins, to verify the email with a OTP, to refresh the jwt token, to reset the password in case it is forgotten, to invite friends via email and to create a tool that automatically generates texts by browsing random websites on the internet.
 
 # Diagramma infrastrutturale #
-_CI/CD e stack tecnologico utilizzato_
+_Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato_
 
 # Conclusioni #
 To sum up, we are reasonably satisfied with the way our project turned out. Though as previously mentioned there are a great deal of useful things that could still be implemented.
