@@ -9,7 +9,7 @@ The main objective is to create a web application that allows its users to pract
 # Useful links #
 * [Github repository](https://github.com/gbrugna/proWriter)
 * [Heroku deployment](https://prowriteralpha.herokuapp.com/)
-* [Apiary]
+* [Apiary](https://prowriter.docs.apiary.io/)
 
 # Goal #
 The goal of the second sprint was to complete what was left behind for further sprints earlier on, namely to implement the social mechanisms, to actualize the login and signup, to realize the administrator's commands and UI and to thoroughly test the app.
