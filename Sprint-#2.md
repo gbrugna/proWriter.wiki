@@ -27,7 +27,18 @@ The agile methodology turned out to be more useful than ever in this second spri
 For an hypothetical third sprint we would surely implement methods to allow admins to add other admins, to verify the email with a OTP, to refresh the jwt token, to reset the password in case it is forgotten, to invite friends via email and to create a tool that automatically generates texts by browsing random websites on the internet.
 
 # Diagramma infrastrutturale #
-_Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato_
+Here's the current structure of the project.
+![Diagramma strutturale](https://user-images.githubusercontent.com/104623303/172340908-f660e685-d170-49f5-bf41-4c4be22900cc.png)
+
+For the web service we used the express library of the Node.js environment.
+
+To model the style of the user interface we used CSS.
+
+To handle authorization we used the jwt library which in our project gets its token from the cookie that gest parsed using a cookie parser.
+
+Bcrypt is used to hash and salt the passwords.
+
+Last but not least Mongoose was adopted in order to be able to contact and make request to the MongoDB server.
 
 # Conclusioni #
 To sum up, we are reasonably satisfied with the way our project turned out. Though as previously mentioned there are a great deal of useful things that could still be implemented.
